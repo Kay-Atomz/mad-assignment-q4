@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Product Categories -->
+    <string-array name="product_categories">
+        <item>Electronics</item>
+        <item>Clothing</item>
+        <item>Food &amp; Beverage</item>
+        <item>Books</item>
+        <item>Home &amp; Garden</item>
+        <item>Sports</item>
+        <item>Toys</item>
+        <item>Other</item>
+    </string-array>
+</resources>

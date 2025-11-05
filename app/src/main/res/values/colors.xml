@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Walmart Brand Colors -->
+    <color name="primary">#0071CE</color> <!-- Walmart Blue -->
+    <color name="primary_dark">#004F9A</color> <!-- Darker Walmart Blue -->
+    <color name="primary_light">#4D9FE0</color> <!-- Lighter Walmart Blue -->
+    <color name="accent">#FFC220</color> <!-- Walmart Spark/Yellow -->
+    <color name="accent_dark">#FFB700</color> <!-- Darker Yellow -->
+    <color name="secondary">#FFC220</color> <!-- Walmart Yellow -->
+    <color name="secondary_dark">#E6A700</color> <!-- Darker Secondary -->
+
+    <!-- Walmart Brand Identity -->
+    <color name="walmart_blue">#0071CE</color>
+    <color name="walmart_yellow">#FFC220</color>
+    <color name="walmart_dark_blue">#041E42</color> <!-- Navy Blue for headers -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#041E42</color> <!-- Dark navy for primary text -->
+    <color name="text_secondary">#5B5B5B</color> <!-- Gray for secondary text -->
+    <color name="text_tertiary">#878787</color>
+    <color name="text_hint">#ABABAB</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_on_blue">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F7F7F7</color> <!-- Light gray -->
+    <color name="background_secondary">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Status Colors (Walmart Style) -->
+    <color name="success">#00A852</color> <!-- Walmart Green -->
+    <color name="success_light">#E5F6EC</color>
+    <color name="warning">#FF8C00</color> <!-- Walmart Orange -->
+    <color name="warning_light">#FFF4E5</color>
+    <color name="error">#E02020</color> <!-- Walmart Red -->
+    <color name="error_light">#FFEBEE</color>
+    <color name="info">#0071CE</color> <!-- Walmart Blue -->
+    <color name="info_light">#E3F2FD</color>
+
+    <!-- Semantic Colors -->
+    <color name="border">#E0E0E0</color>
+    <color name="border_focus">#0071CE</color>
+    <color name="shadow">#00000026</color>
+
+    <!-- Chart Colors (Walmart Palette) -->
+    <color name="chart_1">#0071CE</color> <!-- Blue -->
+    <color name="chart_2">#FFC220</color> <!-- Yellow -->
+    <color name="chart_3">#00A852</color> <!-- Green -->
+    <color name="chart_4">#FF8C00</color> <!-- Orange -->
+    <color name="chart_5">#E02020</color> <!-- Red -->
+
+    <!-- Additional Walmart Colors -->
+    <color name="price_red">#E02020</color> <!-- For price highlights -->
+    <color name="savings_green">#00A852</color> <!-- For savings/discounts -->
+</resources>
